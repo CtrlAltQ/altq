@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CtrlAltQ — Services & Pricing</title>
+  <meta name="description" content="Website design & development services and pricing by CtrlAltQ (Jeremy Clegg)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://ctrlaltq.dev/services">
+
+  <meta property="og:title" content="CtrlAltQ — Services & Pricing">
+  <meta property="og:description" content="Transparent, conversion-focused web design & development. Starter, Business Pro, and E-Commerce packages with add-ons.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ctrlaltq.dev/services">
+  <meta property="og:image" content="https://ctrlaltq.dev/og-services.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CtrlAltQ — Services & Pricing">
+  <meta name="twitter:description" content="Websites that look sharp, load fast, and actually move the needle.">
+  <meta name="twitter:image" content="https://ctrlaltq.dev/og-services.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Web Design & Development",
+    "provider": { "@type": "Person", "name": "Jeremy Clegg" },
+    "areaServed": "United States",
+    "url": "https://ctrlaltq.dev/services",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Packages",
+      "itemListElement": [
+        { "@type": "Offer", "name": "Starter Lite", "price": "99", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Starter", "price": "650", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Business Pro", "price": "1300", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "E-Commerce", "price": "2400", "priceCurrency": "USD" }
+      ]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What platforms do you build on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "React/Next.js, plain HTML/CSS, and WordPress when it makes sense, plus integrations like Stripe, Firebase, and n8n automations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What’s included in SEO basics?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Solid metadata, clean semantic markup, performance passes, sitemap and robots, and analytics."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do payments work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "50% to start and 50% on launch. You can pay by card, ACH, or invoice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you help after launch?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can pick a maintenance plan or hire me hourly as needed."
+        }
+      }
+    ]
+  } 
+  </script>
+
+  <link rel="stylesheet" href="./dist/output.css" />
+  
+  <!-- Google Analytics (disabled until real ID is provided) -->
+  <!-- TODO: Replace GA_MEASUREMENT_ID with the actual ID, then remove this comment block
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+  -->
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-white focus:text-neutral-900 focus:px-3 focus:py-2 focus:rounded">
+    Skip to content
+  </a>
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/70">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="flex items-center gap-2">
+          <div class="h-8 w-8 rounded-xl bg-white text-neutral-900 grid place-items-center font-black">Q</div>
+          <span class="text-lg font-semibold">CtrlAltQ</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#services" class="hover:text-white/90 text-white/70">Services</a>
+          <a href="#pricing" class="hover:text-white/90 text-white/70">Pricing</a>
+          <a href="#process" class="hover:text-white/90 text-white/70">Process</a>
+          <a href="#faq" class="hover:text-white/90 text-white/70">FAQ</a>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition">Get Started</a>
+        </nav>
+        <button id="menuBtn" class="md:hidden p-2" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-white/10">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 grid gap-3 text-sm">
+        <a href="#services" class="text-white/90">Services</a>
+        <a href="#pricing" class="text-white/90">Pricing</a>
+        <a href="#process" class="text-white/90">Process</a>
+        <a href="#faq" class="text-white/90">FAQ</a>
+        <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-4 py-2 text-neutral-900 font-semibold shadow-sm">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+  <!-- Hero -->
+  <section id="home" class="relative isolate overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="py-20 lg:py-28 grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Websites that look sharp, load fast, and actually move the needle.</h1>
+          <p class="mt-4 text-white/70 max-w-prose">I build clean, conversion‑focused sites for small businesses, creators, and startups. Pick a package, add extras if you need them, and let’s ship.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#pricing" class="rounded-xl bg-white px-5 py-3 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition">See Pricing</a>
+            <a href="#portfolio" class="rounded-xl border border-white/20 px-5 py-3 text-white/90 hover:bg-white/5 transition">View Work</a>
+          </div>
+          <div class="mt-6 text-xs text-white/50">Typical turnarounds: Starter 1–2 weeks · Business 2–4 weeks · E‑com 3–6 weeks</div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[16/10] rounded-2xl bg-gradient-to-br from-white/10 to-white/5 ring-1 ring-white/10 overflow-hidden" role="region" aria-roledescription="carousel" aria-label="Project showcase">
+            <div id="portfolioSlider" class="h-full flex transition-transform duration-500">
+              <!-- Project 1: Valhalla Tattoo -->
+              <div class="min-w-full h-full bg-gradient-to-br from-red-500/20 to-black/40 relative flex items-center justify-center" role="group" aria-label="Slide 1 of 3 — Valhalla Tattoo">
+                <div class="text-center text-white px-8">
+                  <div class="w-12 h-12 bg-red-500 rounded-lg mx-auto mb-3 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                  </div>
+                  <h3 class="text-lg font-bold mb-2">Valhalla Tattoo</h3>
+                  <p class="text-sm text-white/80 mb-3">Professional tattoo studio with artist portfolios, online booking, and consultation system</p>
+                  <a href="https://valhalla-tattoo.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs bg-red-500 px-3 py-1.5 rounded-full hover:bg-red-400 transition">
+                    View Live <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </a>
+                </div>
+              </div>
+              <!-- Project 2: Fuller Restoration -->
+              <div class="min-w-full h-full bg-gradient-to-br from-blue-500/20 to-slate-500/40 relative flex items-center justify-center" role="group" aria-label="Slide 2 of 3 — Fuller Restoration">
+                <div class="text-center text-white px-8">
+                  <div class="w-12 h-12 bg-blue-500 rounded-lg mx-auto mb-3 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/>
+                    </svg>
+                  </div>
+                  <h3 class="text-lg font-bold mb-2">Fuller Restoration</h3>
+                  <p class="text-sm text-white/80 mb-3">Home renovation company with service showcase, testimonials, and lead generation forms</p>
+                  <a href="https://fullerrestorationandrenovation.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs bg-blue-500 px-3 py-1.5 rounded-full hover:bg-blue-400 transition">
+                    View Live <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </a>
+                </div>
+              </div>
+              <!-- Project 3: Personal Portfolio -->
+              <div class="min-w-full h-full bg-gradient-to-br from-green-500/20 to-emerald-500/40 relative flex items-center justify-center" role="group" aria-label="Slide 3 of 3 — Developer Portfolio">
+                <div class="text-center text-white px-8">
+                  <div class="w-12 h-12 bg-green-500 rounded-lg mx-auto mb-3 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                  </div>
+                  <h3 class="text-lg font-bold mb-2">Developer Portfolio</h3>
+                  <p class="text-sm text-white/80 mb-3">Personal portfolio with animated backgrounds, project showcase, and professional journey</p>
+                  <a href="https://qtrlaltq-livid-phi.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs bg-green-500 px-3 py-1.5 rounded-full hover:bg-green-400 transition">
+                    View Live <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- Navigation Dots -->
+            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2">
+              <button onclick="slideToProject(0)" class="w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition" id="dot0" aria-label="Go to slide 1" aria-current="true"></button>
+              <button onclick="slideToProject(1)" class="w-2 h-2 rounded-full bg-white/30 hover:bg-white/80 transition" id="dot1" aria-label="Go to slide 2"></button>
+              <button onclick="slideToProject(2)" class="w-2 h-2 rounded-full bg-white/30 hover:bg-white/80 transition" id="dot2" aria-label="Go to slide 3"></button>
+            </div>
+            <!-- Navigation Arrows -->
+            <button onclick="previousProject()" class="absolute left-2 top-1/2 transform -translate-y-1/2 w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition" aria-label="Previous project">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button onclick="nextProject()" class="absolute right-2 top-1/2 transform -translate-y-1/2 w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition" aria-label="Next project">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="scroll-mt-24 py-14 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-2xl sm:text-3xl font-bold">Services</h2>
+        <p class="mt-2 text-white/70">Pick a lane or mix and match. Everything is built with modern best practices and a focus on performance.</p>
+      </div>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-white/10 p-6 bg-white/5">
+          <h3 class="font-semibold text-lg">Starter Site</h3>
+          <p class="mt-1 text-white/70 text-sm">1–3 pages, mobile‑ready, contact form. Perfect for new businesses or campaigns.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 p-6 bg-white/5">
+          <h3 class="font-semibold text-lg">Business Pro</h3>
+          <p class="mt-1 text-white/70 text-sm">4–8 pages, blog setup, SEO basics, analytics, and best‑practice performance.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 p-6 bg-white/5">
+          <h3 class="font-semibold text-lg">E‑Commerce</h3>
+          <p class="mt-1 text-white/70 text-sm">Up to 25 products, payment integration, admin training. Scale‑ready foundations.</p>
+        </div>
+        <!-- Automations & Integrations -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+          <div class="text-left">
+            <h3 class="text-xl font-bold">Automations & Integrations</h3>
+            <p class="text-white/60 text-sm mt-1">Connect your site to the rest of your business. Lead routing, CRMs, email, and ops on autopilot.</p>
+          </div>
+          <ul class="mt-6 text-left space-y-2 text-sm text-white/80">
+            <li>Lead capture → CRM (HubSpot, Notion, Airtable)</li>
+            <li>Email & SMS (Mailchimp, Brevo, Twilio)</li>
+            <li>Payments & forms (Stripe, Typeform)</li>
+            <li>Webhooks + custom API glue</li>
+            <li>Zapier or n8n workflows</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="scroll-mt-24 py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold">Simple pricing. No mystery.
+      </h2>
+      <p class="mt-2 text-white/70 max-w-2xl mx-auto">Transparent packages with room to customize. “Starting at” keeps scope sane, you keep control.</p>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-4">
+        <!-- Card 0: Starter Lite (Lead Magnet) -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+          <div class="text-left">
+            <h3 class="text-xl font-bold">Starter Lite</h3>
+            <p class="text-white/60 text-sm mt-1">One‑page launch to get online fast. Perfect for testing the waters — upgrade for full site + automation.</p>
+            <div class="mt-4 text-4xl font-extrabold">$99<span class="text-base font-semibold text-white/60"> flat</span></div>
+          </div>
+          <ul class="mt-6 text-left space-y-2 text-sm text-white/80">
+            <li>Pre‑designed layout (choose 1 of 3)</li>
+            <li>Copy & images provided by you</li>
+            <li>1 revision round</li>
+            <li>No custom features or CMS</li>
+            <li>Automation available as upgrade</li>
+          </ul>
+          <a href="#contact" class="mt-auto inline-flex justify-center rounded-xl bg-white px-4 py-2 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition" data-package="Starter Lite">Launch in 48 hours</a>
+          <p class="mt-2 text-xs text-white/60">Upgrade within 30 days and your $99 applies to <span class="font-semibold">Starter</span>.</p>
+        </div>
+        <!-- Card 1 -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+          <div class="text-left">
+            <h3 class="text-xl font-bold">Starter</h3>
+            <p class="text-white/60 text-sm mt-1">Full site foundation with essential pages and your first automation workflow set up for you.</p>
+            <div class="mt-4 text-4xl font-extrabold">$650<span class="text-base font-semibold text-white/60"> starting</span></div>
+          </div>
+          <ul class="mt-6 text-left space-y-2 text-sm text-white/80">
+            <li>1–3 pages, responsive</li>
+            <li>Contact form & basic SEO</li>
+            <li>Analytics & speed optimizations</li>
+            <li>1 revision round</li>
+            <li>Includes 1 simple automation workflow</li>
+          </ul>
+          <a href="#contact" class="mt-auto inline-flex justify-center rounded-xl bg-white px-4 py-2 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition" data-package="Starter">Book Starter</a>
+          <p class="mt-2 text-xs text-white/60">Split pay available: 50% to start, 50% on launch.</p>
+        </div>
+        <!-- Card 2 (Featured) -->
+        <div class="relative rounded-2xl border border-amber-300/30 bg-gradient-to-b from-amber-300/10 to-white/5 p-6 ring-1 ring-amber-300/30 flex flex-col">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-amber-300 text-neutral-900 text-xs font-bold">Most Popular</div>
+          <div class="text-left">
+            <h3 class="text-xl font-bold">Business Pro</h3>
+            <p class="text-white/60 text-sm mt-1">For growing brands that need more</p>
+            <div class="mt-4 text-4xl font-extrabold">$1,300<span class="text-base font-semibold text-white/60"> starting</span></div>
+          </div>
+          <ul class="mt-6 text-left space-y-2 text-sm text-white/80">
+            <li>4–8 pages + blog</li>
+            <li>SEO setup & on‑page basics</li>
+            <li>Analytics, performance, accessibility</li>
+            <li>1 month maintenance included</li>
+            <li>2 revision rounds</li>
+            <li>Includes 3 workflows + CRM hookup</li>
+          </ul>
+          <a href="#contact" class="mt-auto inline-flex justify-center rounded-xl bg-amber-300 px-4 py-2 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition" data-package="Business Pro">Book Pro</a>
+          <p class="mt-2 text-xs text-white/70">Split pay available: 50% to start, 50% on launch.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+          <div class="text-left">
+            <h3 class="text-xl font-bold">E‑Commerce</h3>
+            <p class="text-white/60 text-sm mt-1">Sell products, securely and fast</p>
+            <div class="mt-4 text-4xl font-extrabold">$2,400<span class="text-base font-semibold text-white/60"> starting</span></div>
+          </div>
+          <ul class="mt-6 text-left space-y-2 text-sm text-white/80">
+            <li>Up to 25 products</li>
+            <li>Payments & tax setup</li>
+            <li>Admin training (1 hr)</li>
+            <li>Free Speed Pass (Core Web Vitals tune‑up)</li>
+            <li>2 revision rounds</li>
+            <li>Includes 6 workflows + abandoned cart + email capture</li>
+          </ul>
+          <a href="#contact" class="mt-auto inline-flex justify-center rounded-xl bg-white px-4 py-2 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition" data-package="E‑Commerce">Book E‑Com</a>
+          <p class="mt-2 text-xs text-white/60">Split pay available: 50% to start, 50% on launch.</p>
+        </div>
+      </div>
+
+      <!-- Add‑ons -->
+      <div class="mt-14 text-left">
+        <h3 class="text-xl font-bold">Add‑ons</h3>
+        <div class="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3 text-sm">
+          <!-- Automation Add-ons -->
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+            <div class="text-left">
+              <h3 class="text-lg font-bold">Automation Add‑ons</h3>
+            </div>
+            <ul class="mt-4 space-y-1 text-sm text-white/80">
+              <li>Automation audit — $150</li>
+              <li>Lead routing setup — $200</li>
+              <li>CRM pipeline + forms — $250</li>
+              <li>Zapier/n8n workflow — $100 each (≤3 actions)</li>
+              <li>Monthly automation care — $150/mo</li>
+            </ul>
+          </div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Logo refresh — <span class="font-semibold">$150</span></div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Copywriting — <span class="font-semibold">$50 / page</span></div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Extra page — <span class="font-semibold">$120 / page</span></div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Maintenance — <span class="font-semibold">$100 / month</span></div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Speed pass (Core Web Vitals tune‑up) — <span class="font-semibold">$200</span></div>
+          <div class="rounded-xl border border-white/10 p-4 bg-white/5">Social setup — <span class="font-semibold">$200</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="scroll-mt-24 py-16 border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-2xl sm:text-3xl font-bold">How we work</h2>
+        <p class="mt-2 text-white/70">Short, sweet, and predictable. You’ll always know where we are and what’s next.</p>
+      </div>
+      <ol class="mt-8 grid gap-6 md:grid-cols-4">
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="text-sm text-white/60">Step 1</div>
+          <h3 class="font-semibold mt-1">Quick call</h3>
+          <p class="text-sm text-white/70 mt-1">15–20 minutes to confirm scope, timeline, and fit.</p>
+        </li>
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="text-sm text-white/60">Step 2</div>
+          <h3 class="font-semibold mt-1">Proposal</h3>
+          <p class="text-sm text-white/70 mt-1">Fixed price + add‑ons. 50% deposit to book your spot.</p>
+        </li>
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="text-sm text-white/60">Step 3</div>
+          <h3 class="font-semibold mt-1">Build</h3>
+          <p class="text-sm text-white/70 mt-1">Design → dev → review. Weekly updates, no surprises.</p>
+        </li>
+        <li class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div class="text-sm text-white/60">Step 4</div>
+          <h3 class="font-semibold mt-1">Launch & support</h3>
+          <p class="text-sm text-white/70 mt-1">Ship it. Train your team. Optional ongoing care.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="scroll-mt-24 py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-center">FAQ</h2>
+      <div class="mt-8 divide-y divide-white/10 rounded-2xl border border-white/10 overflow-hidden">
+        <details class="group open:bg-white/5">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-left text-sm font-medium hover:bg-white/5">
+            <span>What platforms do you build on?</span>
+            <svg class="h-5 w-5 transition group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+          </summary>
+          <div class="p-5 pt-0 text-white/70 text-sm">React/Next.js, plain HTML/CSS, WordPress when it makes sense, plus integrations like Stripe, Firebase, and n8n automations.</div>
+        </details>
+        <details class="group">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-left text-sm font-medium hover:bg-white/5">
+            <span>What’s included in SEO basics?</span>
+            <svg class="h-5 w-5 transition group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+          </summary>
+          <div class="p-5 pt-0 text-white/70 text-sm">Solid metadata, clean semantic markup, performance passes, sitemap/robots, and analytics.</div>
+        </details>
+        <details class="group">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-left text-sm font-medium hover:bg-white/5">
+            <span>How do payments work?</span>
+            <svg class="h-5 w-5 transition group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+          </summary>
+          <div class="p-5 pt-0 text-white/70 text-sm">50% to start, 50% on launch. Card, ACH, or invoice—your call.</div>
+        </details>
+        <details class="group">
+          <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-left text-sm font-medium hover:bg-white/5">
+            <span>Can you help after launch?</span>
+            <svg class="h-5 w-5 transition group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+          </summary>
+          <div class="p-5 pt-0 text-white/70 text-sm">Yep. Pick a maintenance plan or we can do hourly as needed.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="scroll-mt-24 py-16 border-t border-white/10">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-extrabold">Ready to start?</h2>
+      <p class="mt-2 text-white/70">Tell me what you need and I’ll reply within one business day.</p>
+      <div class="mt-8 rounded-2xl border border-white/10 bg-white/5 p-6 text-left">
+        <form action="https://formspree.io/f/mldeobjw" method="POST" class="grid gap-4">
+          <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_subject" value="New project inquiry — CtrlAltQ">
+          <input type="hidden" name="_redirect" value="https://ctrlaltq.dev/thanks">
+          <input type="hidden" name="package_interest" id="package_interest" value="" />
+          <div class="grid sm:grid-cols-2 gap-4">
+            <label class="sr-only" for="name">Name</label>
+            <input id="name" required name="name" autocomplete="name" placeholder="Your name" class="w-full rounded-xl bg-neutral-900 border border-white/10 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-300" />
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" required type="email" name="email" autocomplete="email" placeholder="Email" class="w-full rounded-xl bg-neutral-900 border border-white/10 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-300" />
+          </div>
+          <label class="sr-only" for="budget">Budget</label>
+          <input id="budget" name="budget" autocomplete="off" placeholder="Budget (optional)" class="w-full rounded-xl bg-neutral-900 border border-white/10 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-300" />
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" required name="message" rows="4" placeholder="What are you building?" class="w-full rounded-xl bg-neutral-900 border border-white/10 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-amber-300"></textarea>
+          <button class="inline-flex justify-center rounded-xl bg-amber-300 px-5 py-3 text-neutral-900 font-semibold shadow-sm hover:shadow-lg transition">Send</button>
+          <p class="text-xs text-white/50">Prefer email? <a class="underline hover:text-white" href="mailto:JeremyTClegg@gmail.com?subject=Project%20Inquiry">JeremyTClegg@gmail.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/10 text-center text-sm text-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <p>© <span id="year"></span> CtrlAltQ (Jeremy Clegg). All rights reserved.</p>
+        <nav class="flex items-center gap-6">
+          <a href="terms.html" class="hover:text-white">Terms</a>
+          <a href="privacy.html" class="hover:text-white">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle (with a11y)
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => {
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    
+    // Portfolio slider (accessible + reduced motion aware)
+    let currentProject = 0;
+    const totalProjects = 3;
+    const slider = document.getElementById('portfolioSlider');
+    const dots = [document.getElementById('dot0'), document.getElementById('dot1'), document.getElementById('dot2')];
+    const slides = Array.from(slider.children);
+    const carouselRegion = slider.parentElement; // the aspect-ratio wrapper
+
+    function updateA11y() {
+      slides.forEach((el, i) => {
+        el.setAttribute('aria-hidden', i === currentProject ? 'false' : 'true');
+      });
+      dots.forEach((dot, i) => {
+        if (!dot) return;
+        dot.setAttribute('aria-current', i === currentProject ? 'true' : 'false');
+        dot.className = i === currentProject 
+          ? 'w-2 h-2 rounded-full bg-white/50 hover:bg-white/80 transition'
+          : 'w-2 h-2 rounded-full bg-white/30 hover:bg-white/80 transition';
+      });
+    }
+
+    function slideToProject(index) {
+      currentProject = index;
+      slider.style.transform = `translateX(-${currentProject * 100}%)`;
+      updateA11y();
+    }
+
+    function nextProject() {
+      slideToProject((currentProject + 1) % totalProjects);
+    }
+
+    function previousProject() {
+      slideToProject((currentProject - 1 + totalProjects) % totalProjects);
+    }
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let autoAdvanceId = null;
+    function startAutoAdvance() {
+      if (!prefersReduced && autoAdvanceId === null) {
+        autoAdvanceId = setInterval(nextProject, 5000);
+      }
+    }
+    function stopAutoAdvance() {
+      if (autoAdvanceId !== null) {
+        clearInterval(autoAdvanceId);
+        autoAdvanceId = null;
+      }
+    }
+
+    carouselRegion.addEventListener('pointerenter', stopAutoAdvance);
+    carouselRegion.addEventListener('pointerleave', startAutoAdvance);
+    carouselRegion.addEventListener('focusin', stopAutoAdvance);
+    carouselRegion.addEventListener('focusout', startAutoAdvance);
+
+    updateA11y();
+    startAutoAdvance();
+
+    // Capture package interest from pricing CTAs
+    document.querySelectorAll('#pricing a[href="#contact"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const card = link.closest('div');
+        const titleEl = card.querySelector('h3');
+        if (titleEl) {
+          document.getElementById('package_interest').value = titleEl.textContent.trim();
+        }
+      });
+    });
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
